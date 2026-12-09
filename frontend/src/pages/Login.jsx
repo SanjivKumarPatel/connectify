@@ -62,7 +62,7 @@ const Login = () => {
   if (loading) return <Loading text='Signing in...' />
 
   return (
-    <div className='min-h-screen bg-gradient-to-br from-purple-600 to-indigo-300 flex flex-col items-center justify-center p-4 sm:p-6'>
+    <div className='min-h-screen bg-gradient-to-tl from-violet-900 to-gray-900 flex flex-col items-center justify-center p-4 sm:p-6'>
       {toast && (
         <Toast
           message={toast.message}
@@ -73,17 +73,17 @@ const Login = () => {
 
       <div className='sm:mx-auto sm:w-full sm:max-w-md'>
         <div className='text-center'>
-          <h2 className='mt-6 text-center text-3xl font-extrabold text-gray-900'>
+          <h2 className='mt-6 text-center text-3xl font-extrabold text-green-100'>
             Welcome Back, to Connectify
           </h2>
-          <p className='mt-2 text-center text-sm text-gray-600'>
+          <p className='mt-2 text-center text-sm text-gray-50'>
             Log in to your account to start posting
           </p>
         </div>
       </div>
 
       <div className='mt-8 sm:mx-auto sm:w-full sm:max-w-md'>
-        <div className='bg-white py-8 px-4 shadow-lg border border-gray-100 sm:rounded-lg sm:px-10'>
+        <div className='bg-white py-8 px-4 shadow-lg border rounded-lg border-gray-100 sm:rounded-lg sm:px-10'>
           <form className='space-y-6' onSubmit={handleSubmit} noValidate>
             {error && (
               <div className='bg-red-50 text-red-600 p-4 rounded-lg text-sm font-medium border border-red-200 flex items-start'>
@@ -105,7 +105,7 @@ const Login = () => {
             <div>
               <label
                 htmlFor='login-email'
-                className='block text-sm font-medium text-gray-700'
+                className='block text-sm font-medium text-gray-800'
               >
                 Email address
               </label>
@@ -114,7 +114,7 @@ const Login = () => {
                   id='login-email'
                   name='email'
                   type='email'
-                  className={`appearance-none block w-full px-3 py-2 border rounded-lg shadow-sm placeholder-gray-400 focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm ${
+                  className={`appearance-none block w-full px-3 py-2 border rounded-lg border-gray-400 shadow-sm placeholder-gray-400 focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm ${
                     fieldErrors.email
                       ? 'border-red-300 bg-red-50'
                       : 'border-gray-300'
@@ -147,7 +147,7 @@ const Login = () => {
                   id='login-password'
                   name='password'
                   type='password'
-                  className={`appearance-none block w-full px-3 py-2 border rounded-lg shadow-sm placeholder-gray-400 focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm ${
+                  className={`appearance-none block w-full px-3 py-2 border rounded-lg border-gray-400 shadow-sm placeholder-gray-400 focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm ${
                     fieldErrors.password
                       ? 'border-red-300 bg-red-50'
                       : 'border-gray-300'

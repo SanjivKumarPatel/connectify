@@ -58,7 +58,7 @@ const Register = () => {
   if (loading) return <Loading text='Creating your account...' />
 
   return (
-    <div className='min-h-screen bg-gradient-to-br from-purple-600 to-indigo-300 flex justify-center items-center px-4'>
+    <div className='min-h-screen bg-gradient-to-tl from-violet-900 to-gray-900 flex justify-center items-center px-4'>
       {toast && (
         <Toast
           message={toast.message}
